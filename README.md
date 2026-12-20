@@ -1,6 +1,6 @@
 # Ant Path Finding using A* Algorithm
 
-[![Hits](https://hits.sh/github.com/vmsaif/ant-path-finding-using-A-Star-algorithm.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/ant-path-finding-using-A-Star-algorithm/)
+[![Hits](https://hits.sh/github.com/afkdojo/ant-path-finding-using-A-Star-algorithm.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/ant-path-finding-using-A-Star-algorithm/)
 
 # About the Game
 
@@ -40,13 +40,13 @@ This repository uses CI/CD to automatically build and release the program for Wi
 - Linux (64-bit)
 - JAR File
 
-You can find them here in the [Releases](https://github.com/vmsaif/ant-path-finding-using-A-Star-algorithm/releases) section.
+You can find them here in the [Releases](https://github.com/afkdojo/ant-path-finding-using-A-Star-algorithm/releases) section.
 
 ## Running the Program
 
 - Make sure you have JRE installed on your computer. You can download JRE [here](https://adoptium.net/) or [here](https://www.oracle.com/java/technologies/javase-jre8-downloads.html).
 
-Downloading the jar file is preferred. You can download the release version of the Game from the latest release [here](https://github.com/vmsaif/ant-path-finding-using-A-Star-algorithm/releases). The program is packaged as a JAR file. You can run the program by double-clicking on the JAR file.
+Downloading the jar file is preferred. You can download the release version of the Game from the latest release [here](https://github.com/afkdojo/ant-path-finding-using-A-Star-algorithm/releases). The program is packaged as a JAR file. You can run the program by double-clicking on the JAR file.
 
 ## **Ubuntu**
 
@@ -205,4 +205,4 @@ In all cases, once the commands are followed, the Java application packaged insi
 
 ## Team
 - Tahsin Ridwan Pulok [@tahsinpulok](https://github.com/tahsinpulok) - collaboration, providing assets and new feature/UI ideas.
-- Saif Mahmud [@vmsaif](https://github.com/vmsaif) - programming and documentation.
+- Saif Mahmud [@afkdojo](https://github.com/afkdojo) - programming and documentation.
